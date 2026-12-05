@@ -144,4 +144,16 @@ vibe     : always studying, always shipping
 
 </div>
 
+<br/>
+
+<div align="center">
+
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph.svg?game=pacman">
+</picture>
+
+</div>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:00ffd5&height=120&section=footer" width="100%" alt="footer" />
