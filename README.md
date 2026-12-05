@@ -148,11 +148,17 @@ vibe     : always studying, always shipping
 
 <div align="center">
 
+<img src="./pixel-top.svg" width="100%" alt="" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=4000&pause=1800&color=7CC4FF&center=true&vCenter=true&width=640&height=44&lines=Breathe+in.+Breathe+out.;You%27re+doing+better+than+you+think.;Rest+is+part+of+the+build.;Small+steps+still+count." alt="Breathe in. Breathe out. You're doing better than you think." />
+
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph.svg?game=pacman">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
+
+<img src="./pixel-bottom.svg" width="100%" alt="" />
 
 </div>
 
