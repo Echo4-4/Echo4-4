@@ -94,8 +94,8 @@ vibe     : always studying, always shipping
       </a>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/Echo4-4/snagit">
-        <img src="./snagit-card.svg" alt="snag it: a simple YouTube downloader, playlist, video or MP3" width="100%" />
+      <a href="https://github.com/Echo4-4/orcastrator">
+        <img src="./orcastrator-card.svg" alt="orcastrator: a visual cloud infrastructure builder that generates Terraform" width="100%" />
       </a>
     </td>
   </tr>
