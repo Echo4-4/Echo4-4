@@ -24,7 +24,7 @@
 $ cat about_me.txt
 
 name     : Taiwo Ogunrotimi (Echo404)
-role     : DevOps & Cloud Engineer
+role     : Cloud DevSecOps Engineer
 location : Nigeria 🇳🇬
 focus    : DevSecOps
 vibe     : always studying, always shipping
