@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER BANNER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:00ffd5&height=220&section=header&text=Taiwo%20Ogunrotimi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=aka%20Echo404&descSize=20&descAlignY=60" width="100%" alt="Taiwo Ogunrotimi banner" />
+<img src="./cloud-banner.svg" width="100%" alt="Taiwo Ogunrotimi, aka Echo404. Cloud, DevOps and DevSecOps" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=00FFD5&center=true&vCenter=true&width=640&lines=DevOps+%26+Cloud+Engineer+%F0%9F%9A%80;DevSecOps+Enthusiast+%F0%9F%9B%A1%EF%B8%8F;Building+secure+things+from+Nigeria+%F0%9F%87%B3%F0%9F%87%AC;I+study+a+lot.+Like%2C+a+lot.+%F0%9F%93%9A" alt="Typing SVG" />
@@ -148,9 +148,9 @@ vibe     : always studying, always shipping
 
 <div align="center">
 
-<img src="./pixel-top.svg" width="100%" alt="" />
+<img src="./cloud-rule.svg" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&duration=4000&pause=1800&color=7CC4FF&center=true&vCenter=true&width=640&height=44&lines=Breathe+in.+Breathe+out.;You%27re+doing+better+than+you+think.;Rest+is+part+of+the+build.;Small+steps+still+count." alt="Breathe in. Breathe out. You're doing better than you think." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=4000&pause=1800&color=7CC4FF&center=true&vCenter=true&width=640&height=44&lines=Breathe+in.+Breathe+out.;You%27re+doing+better+than+you+think.;Rest+is+part+of+the+build.;Small+steps+still+count." alt="Breathe in. Breathe out. You're doing better than you think." />
 
 <picture data-importer="pacman">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
@@ -158,8 +158,8 @@ vibe     : always studying, always shipping
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Echo4-4/Echo4-4/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
-<img src="./pixel-bottom.svg" width="100%" alt="" />
+<img src="./cloud-rule.svg" width="100%" alt="" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e75b6,100:00ffd5&height=120&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1f3a,50:0f7a8a,100:34f5d0&height=120&section=footer" width="100%" alt="footer" />
